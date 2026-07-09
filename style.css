@@ -37,22 +37,25 @@ body{
     border-radius: 20px;
     padding:20px;
    box-shadow: #440000 6px 6px;
+
+
 }
 #moimg{
     border-radius: 20px;
-    width: 400px;
-    height: 400px;
+    width: 70%;
+    max-width: 400px;
+    max-height: 400px;
     margin: 20px;
       box-shadow: #440000 6px 6px;
     border: #990000 4px solid;
-    float: left;
+    float: right;
 }
 #des{
-    font-size :20px;
+    font-size :clamp(20px,2vw,50px);
 
 }
 .cardimgs{
-    width: 300px;
+    width: 25vw;
     text-align: center;
 }
 .clubname{
@@ -68,6 +71,10 @@ body{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+.cards{
+    display: flex;
+    overflow:auto;
 }
 #team{
     margin: 20px;
