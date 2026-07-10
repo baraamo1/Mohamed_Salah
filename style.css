@@ -1,6 +1,7 @@
 body{
     margin:0px;
         background-color:#ffcc99;
+    overflow-x: hidden;
 
 }
 .navbar{
@@ -78,4 +79,13 @@ body{
 }
 #team{
     margin: 20px;
+}
+.names{
+    color: #000000;
+    margin: 20px;
+    border: #440000 solid 4px;
+}
+.alltable{
+        border-collapse: separate;
+ border-spacing: 100px;
 }
