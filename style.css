@@ -1,0 +1,91 @@
+body{
+    margin:0px;
+        background-color:#ffcc99;
+    overflow-x: hidden;
+
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+        background-color: #990000;
+
+}
+.links{
+    
+}
+.lin{
+    border: #ffcc99 2px solid;
+    padding:6px;
+    border-radius: 6px;
+    background-color: #ffcc99;
+    margin: 10px;
+    color:#990000;
+    text-decoration: none;
+    transition: 0.4s;
+}
+.lin:hover{
+    transform: scale(1.2);
+}
+#navtitle{
+    margin: 20px ;
+    color: #ffcc99;
+}
+.all{
+    display: flex;
+    border: 3px solid #990000;
+    margin: 30px;
+    border-radius: 20px;
+    padding:20px;
+   box-shadow: #440000 6px 6px;
+
+
+}
+#moimg{
+    border-radius: 20px;
+    width: 70%;
+    max-width: 400px;
+    max-height: 400px;
+    margin: 20px;
+      box-shadow: #440000 6px 6px;
+    border: #990000 4px solid;
+    float: right;
+}
+#des{
+    font-size :clamp(20px,2vw,50px);
+
+}
+.cardimgs{
+    width: 25vw;
+    text-align: center;
+}
+.clubname{
+    text-align: center;
+}
+.card{
+    border: #990000 solid 4px;
+    border-radius: 30px;
+    width: 40%;
+    margin: 30px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.cards{
+    display: flex;
+    overflow:auto;
+}
+#team{
+    margin: 20px;
+}
+.names{
+    color: #000000;
+    margin: 20px;
+    border: #440000 solid 4px;
+}
+.alltable{
+        border-collapse: separate;
+ border-spacing: 100px;
+}
